@@ -5,9 +5,9 @@ const LoadingState = ({ loadingSteps }) => {
     <div className="mt-12 backdrop-blur-sm bg-white/5 rounded-2xl p-8 border border-white/10 max-w-2xl mx-auto">
       <div className="flex items-center justify-center mb-8">
         <div className="relative">
-          <Loader2 className="w-16 h-16 animate-spin text-indigo-400" />
+          <Loader2 className="w-16 h-16 animate-spin text-cyan-400" />
           <div className="absolute inset-0 flex items-center justify-center">
-            <div className="w-12 h-12 rounded-full bg-indigo-500/20"></div>
+            <div className="w-12 h-12 rounded-full bg-cyan-500/20"></div>
           </div>
         </div>
       </div>
@@ -23,7 +23,7 @@ const LoadingState = ({ loadingSteps }) => {
             <div
               className={`w-2 h-2 rounded-full ${
                 step.active
-                  ? 'bg-indigo-400 animate-pulse'
+                  ? 'bg-cyan-400 animate-pulse'
                   : step.completed
                   ? 'bg-green-400'
                   : 'bg-gray-600'
